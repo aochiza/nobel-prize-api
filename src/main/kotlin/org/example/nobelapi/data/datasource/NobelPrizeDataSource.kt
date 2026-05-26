@@ -5,6 +5,7 @@ import org.example.nobelapi.domain.model.*
 object NobelPrizeDataSource {
     fun loadPrizes(): List<NobelPrize> = listOf(
         NobelPrize(
+            id = 1,
             year = "2023",
             category = "physics",
             laureates = listOf(
@@ -14,6 +15,7 @@ object NobelPrizeDataSource {
             )
         ),
         NobelPrize(
+            id = 2,
             year = "2023",
             category = "chemistry",
             laureates = listOf(
@@ -23,6 +25,7 @@ object NobelPrizeDataSource {
             )
         ),
         NobelPrize(
+            id = 3,
             year = "2023",
             category = "medicine",
             laureates = listOf(
@@ -31,6 +34,7 @@ object NobelPrizeDataSource {
             )
         ),
         NobelPrize(
+            id = 4,
             year = "2022",
             category = "physics",
             laureates = listOf(
@@ -40,6 +44,7 @@ object NobelPrizeDataSource {
             )
         ),
         NobelPrize(
+            id = 5,
             year = "2022",
             category = "chemistry",
             laureates = listOf(
@@ -49,6 +54,7 @@ object NobelPrizeDataSource {
             )
         ),
         NobelPrize(
+            id = 6,
             year = "2020",
             category = "chemistry",
             laureates = listOf(
@@ -57,6 +63,7 @@ object NobelPrizeDataSource {
             )
         ),
         NobelPrize(
+            id = 7,
             year = "2020",
             category = "physics",
             laureates = listOf(

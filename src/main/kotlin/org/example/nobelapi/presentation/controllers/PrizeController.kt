@@ -1,15 +1,12 @@
-package org.example.nobelapi.presentation
+package org.example.nobelapi.presentation.controllers
 
 import org.example.nobelapi.di.AppModule
 import io.ktor.http.*
-import io.ktor.server.application.*
 import io.ktor.server.request.*
 import io.ktor.server.response.*
 import io.ktor.server.routing.*
 import kotlinx.serialization.Serializable
 
-@Serializable
-data class LoginRequest(val username: String, val password: String)
 
 class PrizeController {
 
